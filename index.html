@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anyshya H. | Portfolio</title>
+  <meta name="description" content="Anyshya H. is a computer science student at the University of Missouri and an empathy-driven problem solver, community builder, and entrepreneur based in Kansas City, Missouri.">
+
+  <!-- Open Graph (social sharing previews). Crawlers need absolute URLs here. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anyshya H. | Portfolio">
+  <meta property="og:description" content="Empathy-driven problem solver, community builder, entrepreneur, and technology enthusiast based in Kansas City, Missouri.">
+  <meta property="og:url" content="https://gitnana05.github.io/">
+  <meta property="og:image" content="https://gitnana05.github.io/images/hero.jpg">
+  <meta property="og:image:alt" content="Anyshya H. portfolio preview">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- PLACEHOLDER: replace images/favicon.png with a real favicon (32x32 or larger, square). -->
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+  <!-- Fonts: Figtree (body/UI) + Instrument Serif italic (accent words) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Flags that JS is available so animations and photo fallbacks only apply when they can work. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Navbar ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="nav__logo" href="#top">Anyshya H.</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="nav__toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#projects">Projects</a></li>
+        <li><a class="nav__link" href="#experience">Experience</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">Kansas City, Missouri</p>
+          <h1 class="hero__title" id="hero-title">Hi, I'm <span class="accent">Anyshya</span></h1>
+          <p class="hero__tagline">Empathy-Driven Problem Solver • Community Builder • Entrepreneur • Technology Enthusiast</p>
+          <p class="hero__intro">As a computer science student at an R1 University, I am taking my technical skill into a career as an organizational psychologist because I deeply love both technology and people. I believe the most meaningful work happens when systems are designed for the human on the other side of the screen.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#projects">View projects</a>
+          </div>
+        </div>
+        <figure class="photo photo--portrait hero__photo" data-placeholder="Photo placeholder: images/hero.jpg">
+          <img src="images/hero.jpg" alt="Portrait of Anyshya H. outdoors on campus" width="800" height="1200">
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section section--cream" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__bio reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="section__title" id="about-title">A little <span class="accent">about</span> me</h2>
+            <p>Welcome! I'm a computer science student at the University of Missouri, based in Kansas City, and I'm a self-starter who thrives in mission-driven work. I love bringing people together, and so far that has meant curating and hosting 40+ events on networking, professional development, and community connectedness.</p>
+            <p>I've learned the most by doing: as a Community Outreach intern with the Kansas City Public Library, a Research &amp; Strategy intern with Boys &amp; Girls Clubs of Greater Kansas City, and a Project Management intern with Cyber Creationz Tech. Each role taught me that the best solutions start with listening to the people they're for.</p>
+            <p>I believe, think, and explore outside the box, and I'm happiest turning a big idea into something real for a community. My faith, my altruism, and my God are my superpowers.</p>
+          </div>
+          <div class="gallery reveal">
+            <figure class="photo photo--tall gallery__a" data-placeholder="Photo placeholder: images/about-1.jpg">
+              <img src="images/about-1.jpg" alt="Anyshya with Christina Chandler at Project Lead The Way as InspirED Podcast guests" width="554" height="1200" loading="lazy">
+            </figure>
+            <figure class="photo photo--square gallery__b" data-placeholder="Photo placeholder: images/about-2.jpg">
+              <img src="images/about-2.jpg" alt="Anyshya speaking to an audience at an event" width="1200" height="800" loading="lazy">
+            </figure>
+            <figure class="photo photo--square gallery__c" data-placeholder="Photo placeholder: images/about-3.jpg">
+              <img src="images/about-3.jpg" alt="Anyshya with participants at a team workshop" width="1200" height="900" loading="lazy">
+            </figure>
+          </div>
+        </div>
+
+        <div class="about__cards">
+          <div class="card reveal">
+            <h3 class="card__title">Skills</h3>
+            <ul class="chips" aria-label="Skills">
+              <li class="chip">Application Development</li>
+              <li class="chip">Google Gemini</li>
+              <li class="chip">User Interface Design (UI/UX)</li>
+              <li class="chip">C++</li>
+              <li class="chip">Java</li>
+              <li class="chip">HTML/CSS</li>
+              <li class="chip">Visual design</li>
+              <li class="chip">Program development</li>
+              <li class="chip">Event strategy and planning</li>
+              <li class="chip">I/O psychology research</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <h3 class="card__title">Certifications</h3>
+            <ul class="list">
+              <li>Leadership Mindsets</li>
+              <li>Creating a Culture of Collaboration</li>
+              <li>What Is Generative AI?</li>
+              <li>Certified Agilities Coach</li>
+            </ul>
+          </div>
+          <div class="card reveal">
+            <h3 class="card__title">Honors &amp; Awards</h3>
+            <ul class="list">
+              <li>Pro X Pitch Winner, 2nd Place (2022)</li>
+              <li>KC Scholars Traditional Award Winner</li>
+              <li>Aspirations in Computing Affiliate Winner</li>
+              <li>US Bank Idea Jam 2nd Place Winner</li>
+              <li>Site Superstar Award</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 class="section__title" id="projects-title">Things I've <span class="accent">built</span></h2>
+        </div>
+        <div class="projects">
+          <article class="project reveal">
+            <div class="project__body">
+              <h3 class="project__title">Student-Made Mizzou store</h3>
+              <p>Website manager for the Student-Made Mizzou e-commerce platform, which supports student entrepreneurs with 100+ products.</p>
+              <ul class="chips" aria-label="Tags">
+                <li class="chip">E-commerce</li><li class="chip">Product management</li><li class="chip">Website management</li>
+              </ul>
+              <div class="btn-row btn-row--sm">
+                <a class="btn btn--small" href="https://www.studentmademizzou.com" target="_blank" rel="noopener">Visit site<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <figure class="photo photo--wide" data-placeholder="Photo placeholder: images/project-commpassion.jpg">
+              <img src="images/project-commpassion.jpg" alt="CommPassion logo" width="800" height="500" loading="lazy">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">CommPassion</h3>
+              <p>A founder project that takes high-impact work off the plates of nonprofits to reduce workplace exhaustion and help nonprofit leaders grow their impact.</p>
+              <ul class="chips" aria-label="Tags">
+                <li class="chip">Nonprofit</li><li class="chip">Strategy</li><li class="chip">Community</li>
+              </ul>
+              <div class="btn-row btn-row--sm">
+                <a class="btn btn--small" href="https://www.commpassion.org" target="_blank" rel="noopener">Visit site<span class="visually-hidden"> (opens in a new tab)</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__body">
+              <h3 class="project__title">Nonprofit app tracker</h3>
+              <!-- PLACEHOLDER: replace with one or two sentences on what the app does and who it is for. -->
+              <p>A nonprofit app tracker built with Google Gemini.</p>
+              <ul class="chips" aria-label="Tags">
+                <li class="chip">Application Development</li><li class="chip">Google Gemini</li>
+              </ul>
+              <!-- The GitHub button appears automatically once APP_TRACKER_REPO is set in js/main.js. -->
+              <div class="btn-row btn-row--sm" data-repo-slot>
+                <button class="btn btn--small" type="button" disabled>Coming soon</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__body">
+              <h3 class="project__title">Teen retention research (Boys &amp; Girls Clubs)</h3>
+              <p>Research and strategy work across six club units to improve teen retention, including a pitch that placed 2nd.</p>
+              <ul class="chips" aria-label="Tags">
+                <li class="chip">Research</li><li class="chip">Strategy</li><li class="chip">Youth engagement</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section section--cream" id="experience" aria-labelledby="experience-title">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 class="section__title" id="experience-title">Where I've <span class="accent">been</span></h2>
+        </div>
+
+        <h3 class="timeline__group reveal">Education</h3>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">B.S. Computer Science, Psychology minor</h4>
+              <p class="entry__org">University of Missouri–Columbia</p>
+              <p class="entry__meta">August 2023 – May 2027</p>
+            </article>
+          </li>
+        </ol>
+
+        <h3 class="timeline__group reveal">Work</h3>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Website Manager</h4>
+              <p class="entry__org">Student-Made Mizzou</p>
+              <p class="entry__meta">August 2025 – Present</p>
+              <ul class="entry__list">
+                <li>Manage the Student-Made Mizzou e-commerce platform, which attracts thousands of viewers.</li>
+                <li>Upload and maintain 100+ products to improve visibility and build a scalable online sales experience for student entrepreneurs.</li>
+                <li>Helped generate 3,000+ website visits and $2K+ in sales for student entrepreneurs.</li>
+                <li>Identify website and product-management needs to improve the customer experience and support revenue.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Communications &amp; Camp Support Specialist</h4>
+              <p class="entry__org">Cyber Creationz Tech</p>
+              <p class="entry__meta">July 2025 – Present · Kansas City, MO</p>
+              <ul class="entry__list">
+                <li>Establish communication and social media engagement strategies that strengthen outreach and community engagement.</li>
+                <li>Create engaging content for funders, members, and local organizations.</li>
+                <li>Coordinate with leadership on social media growth and conduct analysis to improve brand development.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Founder</h4>
+              <p class="entry__org">CommPassion</p>
+              <p class="entry__meta">March 2025 – Present</p>
+              <ul class="entry__list">
+                <li>Mission: alleviate workplace exhaustion in nonprofit organizations by taking on high-impact projects.</li>
+                <li>Conducted research with students, nonprofit executives, investors, and community leaders to understand sector-specific needs.</li>
+                <li>Analyzed the nonprofit landscape to identify critical areas for intervention.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <div>
+                <h4 class="entry__title">Project Management Intern</h4>
+                <p class="entry__org">Cyber Creationz Tech</p>
+                <p class="entry__meta">May 2023 – July 2025 · Kansas City, MO</p>
+                <ul class="entry__list">
+                  <li>Designed and facilitated an internship program and enhanced project execution to build curricular resources for technology camps.</li>
+                  <li>Led development of a centralized platform for program resources and engagement used in day-to-day operations.</li>
+                  <li>Applied relationship-driven leadership to strengthen team collaboration and keep projects moving.</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <div>
+                <h4 class="entry__title">Community Outreach Intern</h4>
+                <p class="entry__org">Kansas City Public Library</p>
+                <p class="entry__meta">Summers 2023 and 2024 · Kansas City, MO</p>
+                <ul class="entry__list">
+                  <li>Data entry, community outreach and engagement, public speaking, activity planning and design, youth empowerment, and literacy development.</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <div>
+                <h4 class="entry__title">Research &amp; Strategy Intern</h4>
+                <p class="entry__org">Boys &amp; Girls Clubs of Greater Kansas City</p>
+                <p class="entry__meta">June – July 2022 · Kansas City, MO</p>
+                <ul class="entry__list">
+                  <li>Conducted observational and quantitative research to enhance youth engagement.</li>
+                  <li>Implemented solutions that improved teen retention across six club units.</li>
+                  <li>Pitched to 500+ people, including executives and community members, and placed 2nd.</li>
+                  <li>Developed targeted marketing strategies that reached hundreds of youth in the Kansas City metro area.</li>
+                </ul>
+              </div>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Summer Intern</h4>
+              <p class="entry__org">ProX</p>
+              <p class="entry__meta">June – July 2022 · Kansas City, MO</p>
+              <ul class="entry__list">
+                <li>Second place winner of the 2022 Pro X Pitch Competition.</li>
+              </ul>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Summer Immersion Program Participant</h4>
+              <p class="entry__org">Girls Who Code</p>
+              <p class="entry__meta">June – July 2022 · Kansas City, MO</p>
+              <ul class="entry__list">
+                <li>Built programming projects to strengthen technical coding skills.</li>
+                <li>Collaborated with peers on user-centered leadership and bridging technology with community needs.</li>
+              </ul>
+            </article>
+          </li>
+        </ol>
+
+        <!-- PLACEHOLDER: fill in dates and a highlight for each leadership role before launch. -->
+        <h3 class="timeline__group reveal">Leadership</h3>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Chapter President</h4>
+              <p class="entry__org">National Society of Black Engineers (NSBE)</p>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Peer Learning Assistant (PLA)</h4>
+              <p class="entry__org">Mizzou 101</p>
+            </article>
+          </li>
+          <li class="timeline__item reveal">
+            <article class="entry">
+              <h4 class="entry__title">Member</h4>
+              <p class="entry__org">Griffiths Leadership Society</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container container--narrow contact__inner reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section__title" id="contact-title">Let's <span class="accent">talk</span></h2>
+        <p class="contact__lead">Whether it's an opportunity, a collaboration, or just a hello, my inbox is open. I'd love to hear from you.</p>
+        <div class="btn-row btn-row--center">
+          <a class="btn btn--primary" href="mailto:officialanyshya20@gmail.com">Email me</a>
+        </div>
+        <ul class="socials">
+          <li>
+            <a class="social" href="https://www.linkedin.com/in/anyshyah-149082248" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a class="social" href="https://github.com/GitNaNa05" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57v-2.03c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.34-1.77-1.34-1.77-1.08-.74.09-.73.09-.73 1.2.09 1.83 1.24 1.83 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.62-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .3"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; <span data-year>2026</span> Anyshya H.</p>
+      <p>gitnana05.github.io</p>
+    </div>
+  </footer>
+</body>
+</html>
