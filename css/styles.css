@@ -557,3 +557,26 @@ html:not(.js) .nav__menu { display: flex; position: static; box-shadow: none; bo
   .js .reveal { opacity: 1; transform: none; }
   .btn:hover, .card:hover, .project:hover, .entry:hover, .social:hover { transform: none; }
 }
+
+.js .photo.slideshow img { opacity: 0; transition: opacity 0.6s var(--ease); }
+.js .photo.slideshow img.is-active { opacity: 1; }
+.slideshow__arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 1;
+  display: grid; place-items: center;
+  width: 2.5rem; height: 2.5rem; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85); color: var(--ink);
+  font-size: 1.5rem; line-height: 1; cursor: pointer; box-shadow: var(--shadow);
+}
+.slideshow__arrow:hover { background: #fff; }
+.slideshow__arrow--prev { left: var(--space-3); }
+.slideshow__arrow--next { right: var(--space-3); }
+.slideshow__dots {
+  position: absolute; bottom: var(--space-3); left: 50%; transform: translateX(-50%);
+  z-index: 1; display: flex; gap: var(--space-2);
+}
+.slideshow__dot {
+  width: 0.75rem; height: 0.75rem; padding: 0; border: 0; border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6); box-shadow: 0 0 0 1px rgba(26, 26, 26, 0.25); cursor: pointer;
+}
+.slideshow__dot[aria-current="true"] { background: #fff; }
+@media (prefers-reduced-motion: reduce) { .js .photo.slideshow img { transition: none; } }
